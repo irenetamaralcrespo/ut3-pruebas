@@ -162,4 +162,8 @@ class ClaseDirigidaTest {
         assertTrue(ex.getMessage().contains(fragmentoEsperado), "El mensaje tendría que hablar del " + fragmentoEsperado + ", y dice: " + ex.getMessage());
     }
 
+    /**
+     * comentario
+     */
+
 }
