@@ -6,7 +6,7 @@ import org.junit.jupiter.params.provider.ValueSource;
 import static org.junit.jupiter.api.Assertions.*;
 
 class SocioTest {
-    //Reto
+    //Reto voluntario
     @ParameterizedTest(name = "el número [{0}] no vale")
     @ValueSource(strings = {"", " "})
     void numeroNoValidoLanzaExcepcion(String numero){
