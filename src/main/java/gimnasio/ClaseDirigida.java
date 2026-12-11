@@ -52,4 +52,8 @@ public class ClaseDirigida {
     public boolean cancelar(Socio socio) {
         return inscritos.remove(socio);
     }
+
+    public String resumen() {
+        return nombre + " - aforo " + aforo;
+    }
 }
